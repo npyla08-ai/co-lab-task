@@ -123,6 +123,12 @@ body {
   background-color: #fafafa;
 }
 
+.member-card--highlight {
+  border: 2px solid var(--primary);
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.12);
+}
+
 .member-card h3 {
   font-size: 1.05rem;
   margin-bottom: 0.2rem;
