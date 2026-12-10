@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Co-Lab Team Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       HEADER / NAVBAR
+       Practice Idea: Add navigation links or a dark-mode toggle
+       ========================================================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 id="project-title">Co-Lab Team Hub</h1>
+      <p id="project-tagline" class="tagline">Learning Git, Pull Requests &amp; Merge Conflicts Together</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- =======================================================
+         HERO / STATUS BANNER
+         Conflict Practice Spot: Two teammates can edit the banner
+         heading or button text on the same line to trigger a
+         merge conflict in a Pull Request!
+         ======================================================= -->
+    <section class="card hero-card">
+      <h2>Welcome to Our Team Sandbox</h2>
+      <p>
+        Each teammate should create a new branch, build a small feature,
+        and open a Pull Request to merge into <code>main</code>.
+      </p>
+      <div class="hero-actions">
+        <button id="welcome-btn" class="btn btn-primary" type="button">
+          Say Hello to the Team
+        </button>
+        <span id="welcome-output" class="status-text" aria-live="polite"></span>
+      </div>
+    </section>
+
+    <!-- =======================================================
+         TEAM MEMBERS SECTION
+         Practice Idea: Each teammate adds their own member card
+         or updates their role & favorite tool.
+         ======================================================= -->
+    <section class="card">
+      <div class="section-header">
+        <h2>Team Members</h2>
+        <span class="badge" id="member-count">1 member</span>
+      </div>
+      <div id="team-grid" class="grid">
+        <article class="member-card">
+          <h3>Team Lead</h3>
+          <p class="role">Repo Maintainer</p>
+          <p>Setting up branches, reviewing PRs, and helping resolve merge conflicts.</p>
+        </article>
+        <!-- Teammates: Add your member card below or via app.js! -->
+      </div>
+    </section>
+
+    <!-- =======================================================
+         FEATURE PLAYGROUND SECTION
+         Practice Idea: Build mini features here (e.g., Task List,
+         Quote Generator, Counter, Theme Switcher, Search Filter)
+         ======================================================= -->
+    <section class="card">
+      <div class="section-header">
+        <h2>Feature Playground</h2>
+        <span class="badge">Open for PRs</span>
+      </div>
+      <ul id="feature-list" class="feature-list">
+        <li>
+          <strong>Feature 1:</strong> Interactive Greeting Button (Included)
+        </li>
+        <!-- Teammates: Add your new feature items or sections below -->
+      </ul>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       Conflict Practice Spot: Try updating the footer text from
+       two different branches at the same time.
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>Built by the Co-Lab Team &middot; Version 1.0</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
